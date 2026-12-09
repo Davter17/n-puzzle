@@ -1,3 +1,5 @@
+**Español** · [English](README.md)
+
 # N-Puzzle Web
 
 Una implementación web del clásico juego N-Puzzle (puzzle deslizante) con un resolvedor de IA que demuestra varios algoritmos de búsqueda y heurísticas.
@@ -27,8 +29,8 @@ Una implementación web del clásico juego N-Puzzle (puzzle deslizante) con un r
 
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/Davter17/n-puzzle.git N-Puzzle
-cd N-Puzzle
+git clone https://github.com/Davter17/n-puzzle.git
+cd n-puzzle
 ```
 
 2. Crea un entorno virtual (recomendado):
@@ -56,6 +58,10 @@ Abre tu navegador y navega a:
 ```
 http://localhost:5000
 ```
+
+## Prueba rápida
+
+Empieza con un tablero de 3×3. Elige una heurística, pulsa **Randomizer** y después **Resolve** para ver la solución animada. Repite con otra heurística para explorar las opciones del motor.
 
 ## Cómo Usar
 
@@ -104,7 +110,7 @@ http://localhost:5000
 ## Estructura del Proyecto
 
 ```
-N-Puzzle-web/
+n-puzzle/
 ├── app.py              # Servidor de aplicación Flask
 ├── engine/             # Motor de resolución del puzzle
 │   ├── board.py       # Representación del tablero

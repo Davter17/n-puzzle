@@ -1,3 +1,5 @@
+[Español](README.es.md) · **English**
+
 # N-Puzzle Web
 
 A web-based implementation of the classic N-Puzzle (sliding puzzle) game with an AI solver that demonstrates various search algorithms and heuristics.
@@ -27,8 +29,8 @@ A web-based implementation of the classic N-Puzzle (sliding puzzle) game with an
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd N-Puzzle-web
+git clone https://github.com/Davter17/n-puzzle.git
+cd n-puzzle
 ```
 
 2. Create a virtual environment (recommended):
@@ -56,6 +58,10 @@ Open your browser and navigate to:
 ```
 http://localhost:5000
 ```
+
+## Try it locally
+
+Start with a 3×3 board. Select a heuristic, click **Randomizer**, then click **Resolve** to watch the solution. Repeat with another heuristic to explore the solver options.
 
 ## How to Use
 
@@ -104,7 +110,7 @@ http://localhost:5000
 ## Project Structure
 
 ```
-N-Puzzle-web/
+n-puzzle/
 ├── app.py              # Flask application server
 ├── engine/             # Puzzle solving engine
 │   ├── board.py       # Board representation
